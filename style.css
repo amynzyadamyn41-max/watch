@@ -1,0 +1,226 @@
+.all-page
+{
+    background-image: url("img/background-black.png");
+    height: 100vh;
+}
+.container
+{
+    max-width: 1100px;
+    margin: auto;
+}
+#icons
+{
+    color: white;
+    font-size: 60px;
+    padding: 20px;
+}
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.tag{
+    text-decoration: none;
+    position: relative;
+    bottom: 80px;
+    left: 60px;
+    color: white;
+    padding: 30px 10px;
+    border-radius: 30px;
+}
+.tag:hover{
+    background-color: rgb(81, 144, 239);
+    color: black;
+    transition: 1s;
+}
+li
+{
+    list-style: none;
+}
+.navbar
+{
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    padding: 20px;
+    height: 70px;
+}
+.menu
+{
+    display: flex;
+    gap: 1.2em;
+    font-size: 25px;
+}
+.content
+{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    gap: 2rem;
+}
+.made
+{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+    position: relative;
+    top: 50px;
+}
+.content h1
+{
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 38px;
+}
+.content p
+{
+    color: white;
+}
+.content .links
+{
+    border-radius: 10px;
+    position: relative;
+    bottom: 20px;
+    padding: 20px 30px;
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    background-color: white;
+}
+.content .links:hover
+{
+    background-color: rgb(81, 144, 239);
+    color: black;
+    transition: 1s;
+}
+.image
+{
+    position: relative;
+    left: 100px;
+    width: 450px;
+    height: 300px;
+    border-radius: 40px;
+}
+.content-image
+{
+    position: relative;
+    top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+}
+.content-image .finale
+{
+    width: 180px;
+    height: 100px;
+    border-radius: 10px;
+    opacity: 0.8;
+}
+.content-image .finale:hover
+{
+    opacity: 1;
+}
+#opp
+{
+    color: white;
+}
+@media (max-width:1000px)
+{
+    html,body
+    {
+        overflow-x: hidden;
+    }
+    .navbar
+    {
+        position: relative;
+        right: 10%;
+        padding-bottom: 0px;
+    }
+    .menu
+    {
+        font-size: 22px;
+        gap: 0.4em;
+        position: relative;
+        bottom: 10px;
+    }
+    .content h1
+    {
+        font-size: 25px;
+    }
+    .content
+    {
+        gap: 0.3rem;
+        display: block;
+    }
+    .made
+    {
+        padding: 0 25px;
+        position: relative;
+        bottom: 100px;
+    }
+    .image
+    {
+        width: 250px;
+        height: 200px;
+        position: relative;
+        left: 200px;
+        top: 30px;
+    }
+    .content-image
+    {
+        position: relative;
+        bottom: 50px;
+        padding: 0 20px;
+        gap: 0.5rem;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .all-page
+    {
+        height: 130vh;
+    }
+    @media(max-width: 600px)
+    {
+        .menu
+        {
+            position: relative;
+            top: 60px;
+            right: 5px;
+            font-size: 16px;
+            gap: 0;
+        }
+        #icons
+        {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .all-page
+        {
+            height: 200vh;
+        }
+        .content .links
+        {
+            position: relative;
+            left: 70px;
+        }
+        .image
+        {
+            position: relative;
+            left: 55px;
+            right:100%;
+            top: 60px;
+        }
+        .content-image
+        {
+            padding: 0px 30px;
+            position: relative;
+            left: 60px;
+        }
+    }
+}
